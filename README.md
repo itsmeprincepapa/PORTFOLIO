@@ -1,31 +1,31 @@
-# Portfolio — Papa Mbacké Ndiaye (React + Vite + Tailwind CSS)
+# Portfolio — Papa Mbacké Ndiaye
 
-## Prérequis
-- Node.js 20.19+ ou 22.12+
-- npm
+Portfolio personnel réalisé avec React, Vite et Tailwind CSS.
 
-## Installation
+## Lancer le projet en local
+
+Prérequis : Node.js 18+ et npm.
+
 ```bash
 npm install
-```
-
-## Démarrer en développement
-```bash
 npm run dev
 ```
-Puis ouvrir l’adresse affichée dans le terminal (généralement http://localhost:5173).
 
-## Générer la version de production
+Pour générer la version de production :
+
 ```bash
 npm run build
+npm run preview
 ```
-Le site compilé sera dans le dossier `dist/`.
 
-## Structure
-- `src/App.jsx` : composant React et interactions (texte animé, compteurs, scroll, cartes, copie du contact).
-- `src/portfolio.html` : contenu HTML du portfolio conservé.
-- `src/portfolio.css` : styles du design existant.
-- `src/index.css` : directives Tailwind et styles globaux.
-- `public/images/` : captures des projets extraites du HTML d’origine.
+## Contenu
 
-Le contenu, les liens, les quatre projets et leurs captures sont repris depuis le fichier HTML fourni. Tailwind CSS est installé et prêt à être utilisé pour les prochaines évolutions.
+- Accueil avec accroche professionnelle et illustration technologique animée
+- Présentation des quatre projets avec captures, détails, démos et dépôts GitHub
+- Compétences techniques
+- Parcours académique et expérience AiglixLab
+- Téléchargement du CV PDF
+- Contact, WhatsApp, e-mail et téléphone
+- Mise en page responsive, animations au défilement et prise en charge de `prefers-reduced-motion`
+
+Le CV est disponible dans `public/CV_Papa_Mbacke_Ndiaye.pdf`.
